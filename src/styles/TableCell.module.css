@@ -1,0 +1,23 @@
+.tableBox {
+  width: 300px;
+  height: 300px;
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border: 1px solid black;
+}
+
+.img {
+  height: 200px;
+  width: 200px;
+}
+
+.tableCell {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+}
